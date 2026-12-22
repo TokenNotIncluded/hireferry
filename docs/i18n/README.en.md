@@ -113,7 +113,23 @@ The Tauri 2 desktop client uses the system WebView and connects to the official 
 
 ### Install `hfy`
 
-On Arch Linux, use `yay -S hireferry-cli-bin`, or `hireferry-cli-git` for main builds. Install the server separately with `hireferry-server-bin` or `hireferry-server-git`. See the [AUR guide](../aur.md).
+On Arch Linux, install the CLI or self-hosted server independently. For each component, choose either the prebuilt package or the Git development package.
+
+**CLI** (prebuilt: [`hireferry-cli-bin`](https://aur.archlinux.org/packages/hireferry-cli-bin); Git development: [`hireferry-cli-git`](https://aur.archlinux.org/packages/hireferry-cli-git)):
+
+```sh
+yay -S hireferry-cli-bin
+# Or: yay -S hireferry-cli-git
+```
+
+**Self-hosted server** (prebuilt: [`hireferry-server-bin`](https://aur.archlinux.org/packages/hireferry-server-bin); Git development: [`hireferry-server-git`](https://aur.archlinux.org/packages/hireferry-server-git)):
+
+```sh
+yay -S hireferry-server-bin
+# Or: yay -S hireferry-server-git
+```
+
+See the [AUR guide](../aur.md) for setup and upgrade instructions.
 
 Linux / macOS:
 
