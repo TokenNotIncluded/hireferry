@@ -113,7 +113,23 @@ Tauri 2 桌面版使用系統 WebView，連接官方或自架的 HireFerry 站�
 
 ### 安裝 `hfy`
 
-Arch Linux 可用 `yay -S hireferry-cli-bin`，開發版使用 `hireferry-cli-git`。自架服務端另行安裝 `hireferry-server-bin` 或 `hireferry-server-git`，詳見 [AUR 指南](../aur.md)。
+Arch Linux 可從 AUR 安裝 CLI 或自架伺服器。兩個元件可獨立安裝；每個元件在預編譯套件和 Git 開發套件中擇一。
+
+**CLI** (預編譯套件: [`hireferry-cli-bin`](https://aur.archlinux.org/packages/hireferry-cli-bin); Git 開發套件: [`hireferry-cli-git`](https://aur.archlinux.org/packages/hireferry-cli-git)):
+
+```sh
+yay -S hireferry-cli-bin
+# 或: yay -S hireferry-cli-git
+```
+
+**自架伺服器** (預編譯套件: [`hireferry-server-bin`](https://aur.archlinux.org/packages/hireferry-server-bin); Git 開發套件: [`hireferry-server-git`](https://aur.archlinux.org/packages/hireferry-server-git)):
+
+```sh
+yay -S hireferry-server-bin
+# 或: yay -S hireferry-server-git
+```
+
+初始化、升級及解除安裝方式請見 [AUR 指南](../aur.md)。
 
 Linux / macOS：
 
