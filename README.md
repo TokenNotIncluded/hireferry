@@ -149,7 +149,23 @@ hfy capabilities --json
 hfy auth login --device
 ```
 
-Arch Linux 可安装 `hireferry-cli-bin`；开发版使用 `hireferry-cli-git`。账户连接、升级、卸载、反馈和 Agent 使用方式见 [CLI 指南](docs/cli.md) 与 [AUR 指南](docs/aur.md)。
+Arch Linux 可从 AUR 安装 CLI 或自架服务端。两个组件可独立安装；每个组件在预编译包和 Git 开发包之间二选一。
+
+**CLI** (预编译包: [`hireferry-cli-bin`](https://aur.archlinux.org/packages/hireferry-cli-bin); Git 开发包: [`hireferry-cli-git`](https://aur.archlinux.org/packages/hireferry-cli-git)):
+
+```sh
+yay -S hireferry-cli-bin
+# 或: yay -S hireferry-cli-git
+```
+
+**自架服务端** (预编译包: [`hireferry-server-bin`](https://aur.archlinux.org/packages/hireferry-server-bin); Git 开发包: [`hireferry-server-git`](https://aur.archlinux.org/packages/hireferry-server-git)):
+
+```sh
+yay -S hireferry-server-bin
+# 或: yay -S hireferry-server-git
+```
+
+账户连接、升级、卸载、反馈和 Agent 使用方式见 [CLI 指南](docs/cli.md) 与 [AUR 指南](docs/aur.md)。
 
 ## 下载与客户端形态
 
